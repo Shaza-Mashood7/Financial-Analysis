@@ -7,13 +7,6 @@ An interactive Power BI dashboard that analyses REVENUE, EXPENSES AND PROFIT acr
 
 
 
-
-## Key Insights
-
-- INSIGHT 1
-- INSIGHT 2
-- INSIGHT 3
-
 ## Visuals
 
 - KPI cards: LIST YOUR CARDS
