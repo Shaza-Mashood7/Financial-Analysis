@@ -3,7 +3,8 @@
 An interactive Power BI dashboard that analyses REVENUE, EXPENSES AND PROFIT across REGIONS/DEPARTMENTS. It is built with Power Query for data preparation and DAX for the measures.
 
 ## Dashboard Preview
-<img width="748" height="663" alt="image" src="https://github.com/user-attachments/assets/0843e479-c75a-424b-aa03-6110e4db0a26" />
+<img width="1308" height="733" alt="dashboard" src="https://github.com/user-attachments/assets/85c77927-7f7d-46d5-b143-a447f1b26765" />
+
 
 
 
