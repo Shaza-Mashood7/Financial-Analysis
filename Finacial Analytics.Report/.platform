@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Finacial Analytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a9684e6e-b7da-4e3a-8c46-7869005e2c7c"
+  }
+}
